@@ -3,7 +3,7 @@ _(Marc Schwenzer <m.schwenzer@uni-tuebingen.de>)_
 
 Pipes in R (as used in `magrittr` and `dplyr`-Packages) are a way to write cleaner code and often a time saver. I here document some convenient and a bit tricky ways to use them.
 
-## Using the assignment to the right operator instead of the left `->`
+## Using the assignment to the right operator (`->`)
 Code IMO is the most readable if follows a strict input - modification - output - Logic.
 The right assignment operator does exactly the same as the usual assignment to the left operator `<-`
 input %>%  do_something_with  -> new_obj 
